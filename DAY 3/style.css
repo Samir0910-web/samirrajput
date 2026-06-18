@@ -1,0 +1,177 @@
+*{
+    margin: 0px;0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f0f2f7;
+    color:#0e0909;
+}
+
+/* HEADER */
+header{
+    background:#000000;
+    color:white;
+    padding:50px 10%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+.header-content{
+    max-width:600px;
+}
+
+.header-content h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.header-content p{
+    font-size:18px;
+}
+
+.social-links{
+    margin-top:15px;
+}
+
+.social-links a{
+    text-decoration:none;
+    color:white;
+    margin-right:15px;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#1e293b;
+}
+
+/* SKILLS + EDUCATION */
+.two-column{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.skills span{
+    display:inline-block;
+    background:#1e293b;
+    color:white;
+    padding:10px 15px;
+    margin:5px;
+    border-radius:20px;
+}
+
+/* ACHIEVEMENTS */
+.achievement li{
+    margin-bottom:10px;
+}
+
+/* TIMELINE */
+.timeline{
+    border-left:4px solid #1e293b;
+    padding-left:20px;
+}
+
+.timeline-item{
+    margin-bottom:20px;
+}
+
+/* PROJECTS */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:#f8fafc;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+
+/* CONTACT */
+form input,
+form select,
+form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#1e293b;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#334155;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    background:#1e293b;
+    color:white;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+header{
+    text-align:center;
+    justify-content:center;
+}
+
+.header-content{
+    margin-top:20px;
+}
+
+.two-column{
+    grid-template-columns:1fr;
+}
+
+}
